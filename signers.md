@@ -3,6 +3,7 @@
 - [AgentsORG](https://agents.org.in/): .yaml
 - [Anisota](https://anisota.net/): atproto
 - [any](https://any.org/): any-sync
+- [bboxy450](https://bboxy450.lol/): .md, .den, git, mcp, acp
 - [Bind](https://bind.0data.app/): remotestorage, git
 - [Calculus](https://calculus.build/): .calculus, .json, .ifc, .saf, mcp
 - [Caldera](https://calderacanvas.com/): .md, .mmd
