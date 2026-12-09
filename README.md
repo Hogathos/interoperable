@@ -22,13 +22,13 @@ Interoperable means the user can choose where their data is located, using open 
 
 If the user's data can only live within your app's storage, we don't consider it interoperable. For example, if you list `.sqlite`, its schema should be published separately and the database files should be in a user-definable location.
 
-### Export is not interoperability
-
-Exports, while useful, are only a representation of data. Interoperable means users can directly read and edit the same data that your app uses.
-
 ### Open formats and protocols
 
 Data formats and protocols should have published specs and documentation that many apps can read and write without any loss in fidelity. You're welcome to propose new formats and protocols.
+
+### Export is not interoperability
+
+Exports, while useful, are only a representation of data. Interoperable means users can directly read and edit the same data that your app uses.
 
 ## Translations
 
