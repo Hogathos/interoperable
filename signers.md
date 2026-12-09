@@ -22,26 +22,22 @@
 - [koru.do](https://koru.do/): .md, .textbundle, mcp
 - [Lichen](https://lichen.wiki/): .md, atproto
 - [Linea](https://lineadraw.com/): .linea, .json, .ts, .dxf, mcp
-- [Mains](https://mains.dev/): .sqlite, git
 - [MarkdownPoint](https://markdownpoint.com/): .md, .mdpoint
 - [Massive Wiki](https://massive.wiki/): .md, .yaml, git
 - [Maurice](https://www.chezmaurice.eu/): .md, .yaml, git, mcp
 - [MAW](https://moyf.github.io/moys-asr-workflow/): .mosp, .json
 - [mdbase](https://mdbase.dev/): .md, .yaml, .base
-- [MeetingWords](https://meetingwords.org/): .md, .sqlite
+- [MeetingWords](https://meetingwords.org/): .md
 - [Mempipe](https://www.mempipe.ai/): .md, .csv, .docx, .pptx, .pdf, mcp
 - [Mergio](https://owliai.com/mergio): .md, git
 - [Miyo](https://miyo.md/): .md, mcp
-- [Momentum](https://momentumachines.com/): .sqlite, git
 - [moss](https://mosspub.com/): .md, .json, .csv
 - [mysetup.ai](https://mysetup.ai/): .md, .json
 - [Obsidian](https://obsidian.md/): .md, .yaml, .canvas, .base, git
 - [Octarine](https://octarine.app/): .md
 - [OpenMachine](https://openmachine.app/): .md
-- [OpenWhispr](https://openwhispr.com/): .md, .sqlite
-- [Openza Tasks](https://openza.org/tasks/): .sqlite
 - [Ouro MD](https://ouroboros.bot/ouro-md/): .md, mcp
-- [Ouroboros](https://github.com/ourostack/ouroboros): .md, .sqlite, .json, .jsonl, git, mcp, acp
+- [Ouroboros](https://github.com/ourostack/ouroboros): .md, .json, .jsonl, git, mcp, acp
 - [outl](https://outl.app/): .md
 - [Plaintask](https://plaintask.app/): .md, mcp
 - [Pompom](https://withpompom.com/): .md, .yaml, git

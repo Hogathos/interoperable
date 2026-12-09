@@ -17,3 +17,7 @@ If you want to be considered for the Featured section, add your logo to `/site/a
 ## Translations
 
 Each language is a Markdown file in [letter/](letter/), e.g. `letter/de.md` for [interoperable.md/de/](https://interoperable.md/de/). To preview, run `node scripts/build.mjs` and serve `site/`.
+
+## What doesn't fit our definition
+
+Interoperable means the user can choose where their data is located, and many tools can read and write to it independently. For example, if you list `.sqlite`, its schema should be published separately and the database files should be in a user-definable location. If the user's data can only live within your app's storage, we don't consider this interoperability in our definition.
