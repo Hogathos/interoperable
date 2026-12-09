@@ -26,6 +26,7 @@
 - [MarkdownPoint](https://markdownpoint.com/): .md, .mdpoint
 - [Massive Wiki](https://massive.wiki/): .md, .yaml, git
 - [Maurice](https://www.chezmaurice.eu/): .md, .yaml, git, mcp
+- [MAW](https://moyf.github.io/moys-asr-workflow/): .mosp, .json
 - [mdbase](https://mdbase.dev/): .md, .yaml, .base
 - [MeetingWords](https://meetingwords.org/): .md, .sqlite
 - [Mempipe](https://www.mempipe.ai/): .md, .csv, .docx, .pptx, .pdf, mcp
