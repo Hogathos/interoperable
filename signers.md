@@ -10,6 +10,7 @@
 - [Doto](https://github.com/trevortomesh/doto): .doto
 - [EmptyOS](https://emptyos.com/): .html, .sqlite, git, mcp
 - [GitKB](https://gitkb.com/): .md, .yaml, mcp
+- [GitSync.md](https://gitsync.md/): .md, git
 - [Glyph](https://glyphformac.com/): .md, .yaml, .excalidraw, git
 - [Health.md](https://healthmd.app/): .md, .yaml, mcp
 - [illimité](https://illimite.io/): .md, .yaml, mcp
