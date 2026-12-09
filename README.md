@@ -14,7 +14,7 @@ Use the name of your tool, app, protocol or format, not your company. It will ap
 
 If you want to be considered for the Featured section, add your logo to `/site/assets` as a monochromatic black SVG. Use the same name as your tool, in lowercase, with a hyphen in place of spaces and punctuation, e.g. "Note App" should be `site/assets/note-app.svg`.
 
-## What fits and doesn't fit our definition
+## What fits and doesn't fit
 
 Interoperable means the user can choose where their data is located, using open formats and protocols, that many tools can read and write to independently.
 
