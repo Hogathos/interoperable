@@ -58,6 +58,7 @@
 	links.forEach(function (a) {
 		a.addEventListener("click", function () {
 			try { localStorage.setItem("lang", a.lang); } catch (e) {}
+			a.search = location.search;
 		});
 	});
 	menu.addEventListener("toggle", function () {
