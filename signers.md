@@ -21,6 +21,7 @@
 - [illimité](https://illimite.io/): .md, .yaml, mcp
 - [Jo](https://tryjo.app/): .json
 - [JSON Canvas](https://jsoncanvas.org/): .canvas
+- [JSON Views](https://json-views.com/): .json, mcp
 - [koru.do](https://koru.do/): .md, .textbundle, mcp
 - [Lichen](https://lichen.wiki/): .md, atproto
 - [Linea](https://lineadraw.com/): .linea, .json, .ts, .dxf, mcp
