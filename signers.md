@@ -53,6 +53,7 @@
 - [solstone](https://solstone.app/): .md, .json, .jsonl, .flac, .m4a, .mp4, .webm, mcp
 - [specgit](https://specgit.com/): .md, .canvas, .base, git
 - [Suzuri](https://suzuri.ai/): .md, .qmd, .ipynb, .typ, .tex, .bib, .yaml, git, acp, mcp
+- [Symbiont](https://symbiont.dev): .symbi, .md, .toml, .json, .jsonl, .yaml, mcp, oats
 - [Synth Patch Source](https://source.synthpatch.io/): .json, .svg
 - [Treeline](https://treeline.world/): atproto, .gpx
 - [v2](https://v2editor.com/): .md, git
