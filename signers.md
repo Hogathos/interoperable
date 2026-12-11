@@ -20,6 +20,7 @@
 - [Habitat](https://habitat.network): atproto
 - [Health.md](https://healthmd.app/): .md, .yaml, mcp
 - [illimité](https://illimite.io/): .md, .yaml, mcp
+  - [Iris](https://github.com/Hogathos/iris): .md, .json
 - [Jo](https://tryjo.app/): .json
 - [JSON Canvas](https://jsoncanvas.org/): .canvas
 - [JSON Views](https://json-views.com/): .json, mcp
